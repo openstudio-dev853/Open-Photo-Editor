@@ -1,0 +1,44 @@
+THIRD-PARTY SOFTWARE AND ASSET NOTICES
+
+Open Photo Editor (v1.0.0 "Areo") incorporates components and assets from the
+following third-party open-source projects. Open Studio gratefully acknowledges
+the authors and contributors of these resources.
+
+================================================================================
+
+1. Python & Standard Library (tkinter, os, sys, json, threading)
+================================================================================
+Copyright (c) 2001-2026 Python Software Foundation; All Rights Reserved.
+Licensed under the Python Software Foundation License Version 2.
+
+================================================================================
+2. Pillow (Python Imaging Library Fork)
+
+Copyright (c) 1997-2011 by Secret Labs AB
+Copyright (c) 1995-2011 by Fredrik Lundh and contributors
+Copyright (c) 2010-2026 by Jeffrey A. Clark (Alex) and contributors
+
+Licensed under the Historical Permission Notice and Disclaimer (HPND) License:
+Permission to use, copy, modify, and distribute this software and its
+documentation for any purpose and without fee is hereby granted, provided that
+the above copyright notice appear in all copies and that both that copyright
+notice and this permission notice appear in supporting documentation, and that
+the name of Secret Labs AB or the author not be used in advertising or publicity
+pertaining to distribution of the software without specific, written prior
+permission.
+
+================================================================================
+3. Requests
+
+Copyright (c) 2019 Kenneth Reitz
+Licensed under the Apache License, Version 2.0.
+You may obtain a copy of the License at:
+http://www.apache.org/licenses/LICENSE-2.0
+
+================================================================================
+4. Application Vector Icon Base
+
+Base icon graphic ("Gallery Edit" vector) sourced from SVG Repo
+(https://www.svgrepo.com) under an Open License, modified and customized by
+Open Studio for Open Photo Editor.
+
