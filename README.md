@@ -50,7 +50,7 @@ To run the application directly from source or contribute to development:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com
+git clone https://github.com/openstudio-dev853/Open-Photo-Editor.git
 cd Open-Photo-Editor
 
 # 2. Install required dependencies
