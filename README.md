@@ -92,5 +92,5 @@ Open Photo Editor is the flagship graphics application of **Open Studio**, which
 ## 📜 License & Attributions
 
 * **Copyright © 2026-2027 Open Studio.** All rights reserved.
-* Distributed under the **BSD 3-Clause License**. See [`LICENSE.txt`](LICENSE.txt) for complete terms.
+* Distributed under the **BSD 3-Clause License**. See [`LICENSE`](LICENSE) for complete terms.
 * Third-party libraries (**Python**, **Pillow**, **Requests**) and icon attributions are detailed in [`THIRD_PARTY_LICENSES.txt`](THIRD_PARTY_LICENSES.txt).
