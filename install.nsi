@@ -13,9 +13,9 @@
 !define APP_VERSION "1.0.0"
 !define APP_PUBLISHER "Open Studio"
 !define APP_EXE "OpenPhotoEditor.exe"
-!define SOURCE_DIR "F:\Open Studio\Open Photo Editor\output\OpenPhotoEditor"
-!define LICENSE_PATH "F:\Open Studio\Open Photo Editor\LICENSE.txt"
-!define ICON_PATH "F:\Open Studio\Open Photo Editor\logo.ico"
+!define SOURCE_DIR "dist\OpenPhotoEditor.exe"
+!define LICENSE_PATH "LICENSE"
+!define ICON_PATH "logo.ico"
 !define REG_PATH "Software\${APP_NAME}"
 !define UNINST_REG_PATH "Software\Microsoft\Windows\CurrentVersion\Uninstall\${APP_NAME}"
 
