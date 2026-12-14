@@ -41,7 +41,7 @@
 ## 📥 Installation
 
 ### Option 1: Official Windows Installer (Recommended)
-1. Navigate to the [**Releases**](https://github.com) section of this repository.
+1. Navigate to the [**Releases**](https://github.com/openstudio-dev853/Open-Photo-Editor/releases/tag/v1.0.0) section of this repository.
 2. Download the latest **`OpenPhotoEditor_Setup_v1.0.0.exe`** (or `Setup.exe`) installer.
 3. Run the setup wizard (packaged with **NSIS**) and follow the on-screen instructions.
 
