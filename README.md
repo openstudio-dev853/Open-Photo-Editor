@@ -68,7 +68,7 @@ Open Photo Editor uses **PyInstaller** for standalone binary generation and **NS
 
 1. **Freeze Python Application:**
 ```bash
-pyinstaller --noconsole --onefile --icon=logo.ico --name=OpenPhotoEditor main.py
+pyinstaller --noconsole --onedir --icon=logo.ico --name=OpenPhotoEditor main.py
 ```
 
 2. **Compile NSIS Installer:**
