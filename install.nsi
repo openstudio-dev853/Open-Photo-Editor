@@ -13,7 +13,7 @@
 !define APP_VERSION "1.0.0"
 !define APP_PUBLISHER "Open Studio"
 !define APP_EXE "OpenPhotoEditor.exe"
-!define SOURCE_DIR "dist\OpenPhotoEditor.exe"
+!define SOURCE_DIR "dist\OpenPhotoEditor"
 !define LICENSE_PATH "LICENSE"
 !define ICON_PATH "logo.ico"
 !define REG_PATH "Software\${APP_NAME}"
