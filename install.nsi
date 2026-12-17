@@ -152,4 +152,4 @@ Section "Uninstall"
     
     ; Remove the entire installation directory and all its files/subfolders
     RMDir /r "$INSTDIR"
- SectionEnd
+SectionEnd
